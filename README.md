@@ -49,5 +49,12 @@ I build software end to end, from backend services and automation to embedded ha
 
 ### Education
 
-**CS50: Introduction to Computer Science** · Harvard University
-** Graduanda de ciências da computação**
+### Courses
+
+| Course | Institution |
+|---|---|
+| CS50: Introduction to Computer Science | Harvard University |
+| Software Construction (Java) | MIT |
+| Programming with Purpose | Princeton University |
+| Cybersecurity Foundations | IBM |
+| Science and Implications of Generative AI *(in progress)* | Harvard University |
