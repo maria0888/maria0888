@@ -1,0 +1,41 @@
+### Olá, eu sou a Maria Clara
+
+Desenvolvedora com foco em **cibersegurança, criptografia e automação**. Construo sistemas que lidam com dado sensível partindo de uma premissa simples: proteger primeiro, automatizar depois.
+
+**Onde estou agora**
+- Assistentes com IA que só executam ações depois de confirmação humana
+- Criptografia aplicada: cofres de arquivos, controle de acesso e destruição segura de dados
+- Monitoramento e resposta a incidentes
+
+---
+
+**Linguagens**
+
+`Python` `C` `C++` `Java` `JavaScript` `COBOL` `SQL` `HTML` `JSON` `Bash` `PowerShell`
+
+**Segurança**
+
+`AES-256-GCM` `RSA` `SHA-256` `bcrypt` `scrypt` `HMAC` `SIEM` `Honeypots` `Nmap` `Threat modeling` `Hardening`
+
+**Backend e infraestrutura**
+
+`FastAPI` `SQLite` `PostgreSQL` `Git` `GitHub Actions` `Cloudflare Workers` `WebSockets` `REST APIs`
+
+---
+
+**Projetos em destaque**
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [friday-assistant](https://github.com/maria0888/friday-assistant) | Assistente pessoal por voz com fila de confirmação humana, wake word offline e voice ID | Python, FastAPI, JavaScript |
+| [secure-vault-api](https://github.com/maria0888/secure-vault-api) | Cofre de arquivos com criptografia em envelope, bloqueio por tentativas e crypto-shredding | Python, AES-256-GCM, scrypt |
+| [python-sentinel-honeypot](https://github.com/maria0888/python-sentinel-honeypot) | Honeypot com captura de tentativas de invasão, geolocalização e alertas em tempo real | Python, TCP/IP, Telegram API |
+| [CyberScanner-Python](https://github.com/maria0888/CyberScanner-Python) | Auditoria de rede: descoberta de dispositivos, portas e relatório HTML | Python, Nmap |
+
+---
+
+**Como trabalho**
+- Segredos nunca vão para o repositório
+- Toda ação crítica deixa rastro auditável
+- Testes automatizados antes de considerar algo pronto
+- Documentação que outra pessoa consegue seguir sem me perguntar nada
