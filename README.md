@@ -50,3 +50,4 @@ I build software end to end, from backend services and automation to embedded ha
 ### Education
 
 **CS50: Introduction to Computer Science** · Harvard University
+** Graduanda de ciências da computação**
