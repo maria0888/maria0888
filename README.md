@@ -11,7 +11,11 @@ Desenvolvedora com foco em **cibersegurança, criptografia e automação**. Cons
 
 **Linguagens**
 
-`Python` `C` `C++` `Java` `JavaScript` `COBOL` `SQL` `HTML` `JSON` `Bash` `PowerShell`
+`Python` `C` `C++` `Java` `JavaScript` `SQL` `HTML` `JSON` `Bash` `PowerShell`
+
+**Mainframe**
+
+`COBOL` `RPG` `CICS` `DB2`
 
 **Segurança**
 
@@ -21,6 +25,10 @@ Desenvolvedora com foco em **cibersegurança, criptografia e automação**. Cons
 
 `FastAPI` `SQLite` `PostgreSQL` `Git` `GitHub Actions` `Cloudflare Workers` `WebSockets` `REST APIs`
 
+**IA e hardware**
+
+`LLM tool calling` `Groq` `NVIDIA NIM` `OpenCV` `MediaPipe` `Arduino`
+
 ---
 
 **Projetos em destaque**
@@ -29,8 +37,14 @@ Desenvolvedora com foco em **cibersegurança, criptografia e automação**. Cons
 |---|---|---|
 | [friday-assistant](https://github.com/maria0888/friday-assistant) | Assistente pessoal por voz com fila de confirmação humana, wake word offline e voice ID | Python, FastAPI, JavaScript |
 | [secure-vault-api](https://github.com/maria0888/secure-vault-api) | Cofre de arquivos com criptografia em envelope, bloqueio por tentativas e crypto-shredding | Python, AES-256-GCM, scrypt |
+| [gesture-led-arduino](https://github.com/maria0888/gesture-led-arduino) | LEDs no Arduino controlados por gestos da mão, com visão computacional | C++, Python, OpenCV |
 | [python-sentinel-honeypot](https://github.com/maria0888/python-sentinel-honeypot) | Honeypot com captura de tentativas de invasão, geolocalização e alertas em tempo real | Python, TCP/IP, Telegram API |
 | [CyberScanner-Python](https://github.com/maria0888/CyberScanner-Python) | Auditoria de rede: descoberta de dispositivos, portas e relatório HTML | Python, Nmap |
+
+---
+
+**Formação**
+- CS50: Introduction to Computer Science, Harvard
 
 ---
 
