@@ -1,4 +1,4 @@
-## Maria Clara
+## Maria Clara Macedo
 
 **Security Engineer** · Applied Cryptography · Secure Automation
 
