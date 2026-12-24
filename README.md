@@ -1,8 +1,8 @@
-## Maria Clara Macedo
+## Maria Clara
 
-**Security Engineer** · Applied Cryptography · Secure Automation
+**Software Engineer** · Security & Applied Cryptography · Automation
 
-I design systems that handle sensitive data, with security built into the architecture rather than added afterwards. My work spans applied cryptography, human-in-the-loop automation and the integration of legacy enterprise platforms with modern backends.
+I build software end to end, from backend services and automation to embedded hardware, with a focus on systems that handle sensitive data. Security is part of the architecture from day one: applied cryptography, human-in-the-loop automation and the integration of legacy enterprise platforms with modern backends.
 
 <br>
 
@@ -10,6 +10,7 @@ I design systems that handle sensitive data, with security built into the archit
 
 | Area | Scope |
 |---|---|
+| **Software development** | Backend services and REST APIs, relational databases, desktop and web interfaces, Chrome extensions, embedded C++ |
 | **Applied cryptography** | Envelope encryption (AES-256-GCM), key derivation (scrypt, bcrypt), RSA, HMAC, crypto-shredding, XMLDSig signatures under ICP-Brasil |
 | **Security engineering** | Threat modeling, hardening, SIEM, honeypots, network auditing, tamper-evident audit trails |
 | **Secure automation** | LLM agents with tool calling behind human approval queues, least-privilege execution, offline voice interfaces |
