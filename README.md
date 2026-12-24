@@ -37,6 +37,8 @@ Desenvolvedora com foco em **cibersegurança, criptografia e automação**. Cons
 |---|---|---|
 | [friday-assistant](https://github.com/maria0888/friday-assistant) | Assistente pessoal por voz com fila de confirmação humana, wake word offline e voice ID | Python, FastAPI, JavaScript |
 | [secure-vault-api](https://github.com/maria0888/secure-vault-api) | Cofre de arquivos com criptografia em envelope, bloqueio por tentativas e crypto-shredding | Python, AES-256-GCM, scrypt |
+| [gestao-pro-erp](https://github.com/maria0888/gestao-pro-erp) | ERP para pequenas empresas: estoque, vendas, NF-e assinada (XMLDSig, ICP-Brasil), agenda e painel | Python, FastAPI, SQLite |
+| [f1-lap-simulator](https://github.com/maria0888/f1-lap-simulator) | Simulador de tempo de volta de F1: downforce, círculo de aderência, aceleração e frenagem | Python, NumPy, Matplotlib |
 | [gesture-led-arduino](https://github.com/maria0888/gesture-led-arduino) | LEDs no Arduino controlados por gestos da mão, com visão computacional | C++, Python, OpenCV |
 | [python-sentinel-honeypot](https://github.com/maria0888/python-sentinel-honeypot) | Honeypot com captura de tentativas de invasão, geolocalização e alertas em tempo real | Python, TCP/IP, Telegram API |
 | [CyberScanner-Python](https://github.com/maria0888/CyberScanner-Python) | Auditoria de rede: descoberta de dispositivos, portas e relatório HTML | Python, Nmap |
