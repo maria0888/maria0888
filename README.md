@@ -1,57 +1,51 @@
-### Olá, eu sou a Maria Clara
+## Maria Clara
 
-Desenvolvedora com foco em **cibersegurança, criptografia e automação**. Construo sistemas que lidam com dado sensível partindo de uma premissa simples: proteger primeiro, automatizar depois.
+**Security Engineer** · Applied Cryptography · Secure Automation
 
-**Onde estou agora**
-- Assistentes com IA que só executam ações depois de confirmação humana
-- Criptografia aplicada: cofres de arquivos, controle de acesso e destruição segura de dados
-- Monitoramento e resposta a incidentes
+I design systems that handle sensitive data, with security built into the architecture rather than added afterwards. My work spans applied cryptography, human-in-the-loop automation and the integration of legacy enterprise platforms with modern backends.
 
----
+<br>
 
-**Linguagens**
+### Core expertise
 
-`Python` `C` `C++` `Java` `JavaScript` `SQL` `HTML` `JSON` `Bash` `PowerShell`
+| Area | Scope |
+|---|---|
+| **Applied cryptography** | Envelope encryption (AES-256-GCM), key derivation (scrypt, bcrypt), RSA, HMAC, crypto-shredding, XMLDSig signatures under ICP-Brasil |
+| **Security engineering** | Threat modeling, hardening, SIEM, honeypots, network auditing, tamper-evident audit trails |
+| **Secure automation** | LLM agents with tool calling behind human approval queues, least-privilege execution, offline voice interfaces |
+| **Enterprise systems** | COBOL, RPG, CICS and DB2 alongside Python and REST services |
 
-**Mainframe**
+<br>
 
-`COBOL` `RPG` `CICS` `DB2`
+### Selected work
 
-**Segurança**
-
-`AES-256-GCM` `RSA` `SHA-256` `bcrypt` `scrypt` `HMAC` `SIEM` `Honeypots` `Nmap` `Threat modeling` `Hardening`
-
-**Backend e infraestrutura**
-
-`FastAPI` `SQLite` `PostgreSQL` `Git` `GitHub Actions` `Cloudflare Workers` `WebSockets` `REST APIs`
-
-**IA e hardware**
-
-`LLM tool calling` `Groq` `NVIDIA NIM` `OpenCV` `MediaPipe` `Arduino`
-
----
-
-**Projetos em destaque**
-
-| Projeto | O que é | Stack |
+| Project | Problem solved | Technical highlights |
 |---|---|---|
-| [friday-assistant](https://github.com/maria0888/friday-assistant) | Assistente pessoal por voz com fila de confirmação humana, wake word offline e voice ID | Python, FastAPI, JavaScript |
-| [secure-vault-api](https://github.com/maria0888/secure-vault-api) | Cofre de arquivos com criptografia em envelope, bloqueio por tentativas e crypto-shredding | Python, AES-256-GCM, scrypt |
-| [gestao-pro-erp](https://github.com/maria0888/gestao-pro-erp) | ERP para pequenas empresas: estoque, vendas, NF-e assinada (XMLDSig, ICP-Brasil), agenda e painel | Python, FastAPI, SQLite |
-| [f1-lap-simulator](https://github.com/maria0888/f1-lap-simulator) | Simulador de tempo de volta de F1: downforce, círculo de aderência, aceleração e frenagem | Python, NumPy, Matplotlib |
-| [gesture-led-arduino](https://github.com/maria0888/gesture-led-arduino) | LEDs no Arduino controlados por gestos da mão, com visão computacional | C++, Python, OpenCV |
-| [python-sentinel-honeypot](https://github.com/maria0888/python-sentinel-honeypot) | Honeypot com captura de tentativas de invasão, geolocalização e alertas em tempo real | Python, TCP/IP, Telegram API |
-| [CyberScanner-Python](https://github.com/maria0888/CyberScanner-Python) | Auditoria de rede: descoberta de dispositivos, portas e relatório HTML | Python, Nmap |
+| [**secure-vault-api**](https://github.com/maria0888/secure-vault-api) | Storing sensitive files so that brute force destroys data instead of exposing it | Per-file DEKs wrapped by a scrypt-derived KEK, AES-256-GCM with AAD binding, crypto-shredding, hash-chained audit log |
+| [**secure-report-bot**](https://github.com/maria0888/secure-report-bot) | Distributing personal-data reports to a group without leaking them | Admin-only release, scrypt password verification, in-memory encryption, key destruction after 3 failures, PII masking |
+| [**friday-assistant**](https://github.com/maria0888/friday-assistant) | Giving an AI agent real system access without losing control | Confirmation queue for every side effect, local-only privileged actions, offline wake word, speaker verification |
+| [**gestao-pro-erp**](https://github.com/maria0888/gestao-pro-erp) | Inventory, sales, scheduling and electronic invoicing for small businesses | NF-e 4.00 XML, mod-11 access key, XMLDSig signing, transactional stock with database constraints, RBAC |
+| [**f1-lap-simulator**](https://github.com/maria0888/f1-lap-simulator) | Estimating lap time from vehicle physics | Quasi-steady-state solver, downforce-dependent cornering limit, friction circle, forward and backward passes |
+| [**gesture-led-arduino**](https://github.com/maria0888/gesture-led-arduino) | Controlling hardware with hand gestures in real time | MediaPipe hand landmarks, debouncing, single-byte serial protocol, fail-safe firmware |
 
----
+<br>
 
-**Formação**
-- CS50: Introduction to Computer Science, Harvard
+### Technology
 
----
+<img src="https://skillicons.dev/icons?i=py,c,cpp,java,js,html,postgres,sqlite,fastapi,git,githubactions,cloudflare,linux,arduino,opencv&perline=15" alt="Python, C, C++, Java, JavaScript, HTML, PostgreSQL, SQLite, FastAPI, Git, GitHub Actions, Cloudflare, Linux, Arduino, OpenCV" />
 
-**Como trabalho**
-- Segredos nunca vão para o repositório
-- Toda ação crítica deixa rastro auditável
-- Testes automatizados antes de considerar algo pronto
-- Documentação que outra pessoa consegue seguir sem me perguntar nada
+**Also:** COBOL · RPG · CICS · DB2 · Bash · PowerShell · Cloudflare Workers · WebSockets · Groq · NVIDIA NIM · MediaPipe
+
+<br>
+
+### Engineering principles
+
+- Secrets never live in source control; configuration fails closed when they are missing.
+- Every privileged action is explicit, confirmed and auditable.
+- Nothing ships without automated tests, and limitations are documented honestly.
+
+<br>
+
+### Education
+
+**CS50: Introduction to Computer Science** · Harvard University
